@@ -3,6 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google tag (gtag.js): the "drdoubleb.com – all sites" property. It loads only on the live site,
+     so local copies and the single-file build in dist/ send nothing. -->
+<script>
+  if (/(^|\.)drdoubleb\.com$/.test(location.hostname)) {
+    var gaTag = document.createElement('script');
+    gaTag.async = true;
+    gaTag.src = 'https://www.googletagmanager.com/gtag/js?id=G-HSVTD5SR1R';
+    document.head.appendChild(gaTag);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-HSVTD5SR1R');
+  }
+</script>
 <title>Nucleus Net</title>
 <meta name="description" content="Train a tiny neural network on blood counts and nuclei, watching every node and weight as it learns: from a single layer to a convolutional network.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
